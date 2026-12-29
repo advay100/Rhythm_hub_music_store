@@ -1,0 +1,47 @@
+# RhythmHub Music Store
+
+FastAPI, SQLAlchemy, Alembic, MySQL and React.
+
+## 1. Database
+
+In MySQL, run `CREATE DATABASE music_store;`
+
+## 2. Backend
+
+Create `backend/.env`:
+
+```
+DB_USER=root
+DB_PASSWORD='your_mysql_password'
+DB_HOST=localhost
+DB_PORT=3306
+DB_NAME=music_store
+SECRET_KEY=a_long_random_string
+```
+
+Then run:
+
+```
+cd backend
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+alembic upgrade head
+python seed.py
+uvicorn app.main:app --reload
+```
+
+## 3. Frontend (second terminal)
+
+```
+cd frontend
+npm install
+npm run dev
+```
+
+Open http://localhost:5173
+
+## Test accounts (local only)
+
+- Admin: admin / admin123
+- Customer: customer / customer123

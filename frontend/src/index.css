@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f5f7; color: #222; }
+main { max-width: 1100px; margin: 0 auto; padding: 20px; }
+
+.navbar { display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 20px; background: #1f1b3a; color: white; }
+.navbar h1 { margin: 0; font-size: 24px; }
+
+.row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 10px 0; }
+.navbar .row { margin: 0; }
+.grow { flex: 1; min-width: 160px; }
+
+.grid { display: grid; gap: 16px; margin-top: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.card, .panel, .modal { background: white; padding: 16px; border-radius: 10px;
+  border: 1px solid #ddd; }
+.card h3 { margin: 10px 0 4px; }
+.card p { margin: 4px 0 10px; }
+.price { font-size: 20px; font-weight: bold; }
+.badge { padding: 3px 10px; border-radius: 20px; background: #e5defc;
+  color: #40248f; font-size: 13px; }
+
+input, select, button { padding: 9px 12px; border: 1px solid #bbb;
+  border-radius: 6px; font: inherit; }
+button { background: #5b34c9; color: white; border: none; cursor: pointer; }
+button:disabled { background: #767676; cursor: not-allowed; }
+button.danger { background: #b3261e; }
+button.link { background: none; color: #5b34c9; }
+
+.overlay { position: fixed; inset: 0; display: grid; place-items: center;
+  background: rgba(0, 0, 0, 0.5); }
+.modal { display: grid; gap: 10px; width: min(340px, 90%); }
+.modal h2 { margin: 0; }
+.error { color: #b3261e; margin: 0; }
+.message { padding: 10px; background: #e5defc; border-radius: 6px; }
